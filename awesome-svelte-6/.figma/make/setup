@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Runs once on first open. System-level prerequisites.
+set -euo pipefail
+
+# Node is the only requirement; verify it's present.
+if ! command -v node >/dev/null 2>&1; then
+  echo "Node.js is required but was not found on PATH." >&2
+  exit 1
+fi
+
+echo "setup: node $(node --version) detected."
