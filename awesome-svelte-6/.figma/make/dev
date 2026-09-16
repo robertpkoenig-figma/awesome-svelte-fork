@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Starts the dev server. Killed on project close.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+
+# Load PORT / FIGMA_MAKE_URL from the env file.
+set -a
+# shellcheck disable=SC1091
+source ".figma/make/env"
+set +a
+
+exec node server.js

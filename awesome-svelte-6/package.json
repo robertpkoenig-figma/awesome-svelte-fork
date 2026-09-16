@@ -1,0 +1,13 @@
+{
+  "name": "awesome-svelte-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local preview server that renders the Awesome Svelte README as a browsable web page.",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "marked": "^12.0.2"
+  }
+}

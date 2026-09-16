@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Verifies the dev server is reachable.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+
+set -a
+# shellcheck disable=SC1091
+source ".figma/make/env"
+set +a
+
+URL="http://localhost:${PORT}/healthz"
+
+for i in $(seq 1 30); do
+  if curl -fsS "$URL" >/dev/null 2>&1; then
+    echo "verify: dev server is up at http://localhost:${PORT}"
+    exit 0
+  fi
+  sleep 1
+done
+
+echo "verify: dev server did not become reachable at $URL" >&2
+exit 1
