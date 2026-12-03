@@ -15,7 +15,7 @@ const PAGE = (body) => `<!doctype html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Awesome Svelte</title>
+  <title>Super Awesome Svelte</title>
   <style>
     :root { color-scheme: light dark; }
     body {
