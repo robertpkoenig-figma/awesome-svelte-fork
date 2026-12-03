@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/../../awesome-svelte-6"
+exec npm install --no-audit --no-fund --package-lock=false

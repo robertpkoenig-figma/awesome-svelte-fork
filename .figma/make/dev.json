@@ -1,0 +1,4 @@
+{
+  "installOn": ["awesome-svelte-6/package.json"],
+  "restartOn": ["awesome-svelte-6/server.js"]
+}
