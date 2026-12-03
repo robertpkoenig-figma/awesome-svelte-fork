@@ -24,10 +24,10 @@ const PAGE = (body) => `<!doctype html>
       padding: 2.5rem 1.25rem 6rem;
       font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: #1b1b1f;
-      background: #fff;
+      background: #dcfce7;
     }
     @media (prefers-color-scheme: dark) {
-      body { color: #e6e6e6; background: #16161a; }
+      body { color: #e6e6e6; background: #143d28; }
       a { color: #ff6b4a; }
       code { background: #26262c; }
       pre { background: #26262c; }
