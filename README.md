@@ -7,7 +7,7 @@
   <br>
 </p>
 
-# Super Awesome Svelte [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+# Superist Awesome Svelte [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 > ⚡ A curated list of awesome Svelte resources
 
@@ -17,7 +17,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 
 ## Contents
 
-- [Super Awesome Svelte](#super-awesome-svelte-)
+- [Superist Awesome Svelte](#superist-awesome-svelte-)
   - [Contents](#contents)
   - [Resources](#resources)
     - [Official Resources](#official-resources)
